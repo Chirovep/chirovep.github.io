@@ -1,5 +1,6 @@
 # Promise Chirove - Portfolio
 
-Live site: https://chirovep.github.io/
+Live: https://chirovep.github.io/
+Previous version: https://chirovep.github.io/v1/
 
-This repository contains the portfolio, CV and supporting documents.
+Built with HTML, CSS and a small amount of JavaScript.
